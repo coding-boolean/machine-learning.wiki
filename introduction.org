@@ -1,0 +1,9 @@
+      in the last centries a lot of us had heard about the term machine learning and how this last is playing a big role in the latest technologies and inovations ,so what's the meaning of ML , why we yse it ? , and how? 
+so machine learning is a part of artificial intelligence , it means that the machine is learning and improving byitself without the help of human by giving it a dataset (a big amout of collected data).
+
+ML has a lot of benefits :
+1. it can help discover patterns that were not immediatly apparent.
+2. can treat a large amount of data with more accurate and short programms (reduce human efforts).
+3. automatically adapt to changes and deal with noisy environment.
+
+
