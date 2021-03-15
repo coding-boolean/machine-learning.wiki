@@ -1,0 +1,14 @@
+*supervised learning* : (learn with example) (the learning is guided by a teacher that supervise all the process) it is about giving the algorithme a labeled dataset (dataset paired with the correct output) and this algo will correlate the patterns of the data with the output then after the training is finished we will give this algo new data (new instances)the algo will find the most suitable label for this data by comparing its patterns to ones of the previous data witch he had learned about in the training .
+supervised learning has 2 types:
+
+# **classification:**the object of this one is to take an input value and assign it to a class
+ _example:_
+spam filtring: here we will feed our algorithme a data of labeled emails (wether it is a spam or not) so that the algo can learn to filter the new emails 
+# *regression:*the object of this one is to predict a continuous number 
+ _example:_
+house price prediction 
+
+***
+
+
+***
