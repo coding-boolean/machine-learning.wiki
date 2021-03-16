@@ -1,3 +1,12 @@
+*this is the second lesson we will talk about the idfferent types of machine learning in brief*
+
+
+***
+
+***
+
+***
+ 
 *supervised learning* : (learn with example) (the learning is guided by a teacher that supervise all the process) it is about giving the algorithme a labeled dataset (dataset paired with the correct output) and this algo will correlate the patterns of the data with the output then after the training is finished we will give this algo new data (new instances)the algo will find the most suitable label for this data by comparing its patterns to ones of the previous data witch he had learned about in the training .
 supervised learning has 2 types:
 
@@ -12,3 +21,31 @@ house price prediction
 
 
 ***
+*unsupervised learning:*this type of learning deals with unlabeledd data it means that it is not supervised it doesn't need a teacher .
+the system tries to work on its own to discover patterns and relation betwwen attributes ...
+unsupervised learning has a lot of types some of them are:
+# *clustering:*this algo will divide the unlabeled input into groups by discovering relations between these inputs by itself
+_example:_
+using a clustering algorithme in a website to know the preferances of the clients (it will divide them into groups for example: 20% are books lovers,30% are music lovers...)
+# *anomaly detection:*it is an algorithme to detect the rare events and items that are suspecious the anomalies may be (noises,outliers...)
+_example:_ credit card transaction to prevent fraud.
+# *association rule learning:*it is for discovering interesting relations between attributes.
+_example:_running this algo on sales log may reveals that people generally buy chips and juice together so may want to place them togrther.
+
+***
+
+
+
+***
+*semi-supervised learning:* _the intersection of supervised and unsupervised_ 
+_example:_ google photo will cluster photos buy person but it needs their names for better results so the teacher should teach it their names .
+
+***
+
+***
+*reinforcement learning:*
+here the learning system is called agent 
+the agent will act then receive reward or penality 
+he will learn byitself what is the best policy(strategy) to get the most reward 
+_policy:defines what action the agent should choose when it is in a given situation_
+_example:_ a robot learning how to walk 
